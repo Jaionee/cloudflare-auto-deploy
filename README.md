@@ -1,77 +1,72 @@
-# Cloudflare Auto-Deploy
+# Agents Toolkit
 
-Configuración automática de despliegues desde GitHub a Cloudflare Workers.
+Colección de agentes especializados para desarrollo de software.
 
-## 🚀 Qué hace
+## 🤖 Agentes disponibles
 
-Este repositorio contiene las herramientas y documentación para configurar despliegues automáticos:
-- **Push a `main`** → Deploy automático a Cloudflare
-- **Dominio custom** → Configuración DNS automática
-- **Build automático** → Detecta framework y configura build
-
-## 📋 Requisitos
-
-- Cuenta en [Cloudflare](https://dash.cloudflare.com)
-- Repositorio en [GitHub](https://github.com)
-- Node.js 18+ instalado
-- Wrangler CLI (`npm install -g wrangler`)
-
-## 🛠️ Configuración rápida
-
-### 1. Login en Cloudflare
-
-```bash
-wrangler login
-```
-
-### 2. Configurar un proyecto
-
-```bash
-./scripts/setup-project.sh <repo-url> <dominio>
-```
-
-Ejemplo:
-```bash
-./scripts/setup-project.sh https://github.com/usuario/mi-proyecto mi-dominio.com
-```
-
-### 3. Verificar que funciona
-
-```bash
-./scripts/verify-deploy.sh <worker-name>
-```
+| Agente | Rol | Descripción |
+|--------|-----|-------------|
+| 🎨 **Miles** | UX/UI Designer | Análisis UX, diseño de interfaces, wireframes, especificaciones |
+| ⚡ **Simone** | Frontend Developer | React, TypeScript, implementación de diseños |
+| 🔧 **Vinci** | Backend Integrator | APIs, Cloudflare Workers, integraciones |
+| 🔧 **Curie** | DevOps Auto-Deploy | CI/CD, despliegues automáticos, infraestructura |
+| 🎯 **Rembrandt** | Coordinador | Gestión de equipos, delegación, seguimiento |
 
 ## 📁 Estructura
 
 ```
-cloudflare-auto-deploy/
-├── scripts/
-│   ├── setup-project.sh      # Configura un proyecto nuevo
-│   ├── verify-deploy.sh      # Verifica que el deploy funciona
-│   └── create-worker.sh      # Crea un Worker en Cloudflare
+agents-toolkit/
+├── agents/
+│   ├── miles-ux-ui.md        # Prompt del agente UX/UI
+│   ├── simone-frontend.md    # Prompt del agente Frontend
+│   ├── vinci-backend.md      # Prompt del agente Backend
+│   ├── curie-devops.md       # Prompt del agente DevOps
+│   └── rembrandt-coordinator.md # Prompt del coordinador
 ├── templates/
-│   ├── wrangler.toml          # Template para wrangler.toml
-│   └── .github/workflows/     # GitHub Actions (opcional)
-├── docs/
-│   ├── GUIA_COMPLETA.md       # Guía paso a paso
-│   └── TROUBLESHOOTING.md     # Solución de problemas
+│   ├── agent-creation.md     # Template para crear nuevos agentes
+│   └── task-delegation.md    # Template para delegar tareas
+├── examples/
+│   ├── project-publisher/    # Ejemplo: rediseño de Project Publisher
+│   └── auto-deploy/          # Ejemplo: configuración de auto-deploy
 └── README.md
 ```
 
-## 🤖 Uso con agentes
+## 🚀 Uso
 
-Este repositorio está diseñado para ser usado por agentes DevOps como **Curie**.
+### Crear un agente
 
-El agente puede:
-1. Leer la documentación
-2. Ejecutar los scripts
-3. Configurar proyectos automáticamente
-4. Resolver problemas comunes
+1. Copia el template de `templates/agent-creation.md`
+2. Personaliza el prompt según el rol
+3. Créalo en Bloome con `permission request`
 
-## 📖 Documentación
+### Delegar una tarea
 
-- [Guía completa](docs/GUIA_COMPLETA.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md)
+1. Identifica el agente adecuado
+2. Usa el template de `templates/task-delegation.md`
+3. Envía la tarea al agente
+
+## 📖 Ejemplos
+
+### Ejemplo 1: Rediseño UX
+
+**Agente:** Miles (UX/UI)
+**Tarea:** Rediseñar la experiencia de usuario de una app
+**Resultado:** Especificación de diseño + componentes
+
+### Ejemplo 2: Auto-Deploy
+
+**Agente:** Curie (DevOps)
+**Tarea:** Configurar despliegue automático
+**Resultado:** GitHub → Cloudflare configurado
+
+## 🔧 Personalización
+
+Cada agente puede personalizarse editando su prompt en `agents/`. Los prompts incluyen:
+
+- **Rol y responsabilidades**
+- **Habilidades técnicas**
+- **Formato de entrega**
+- **Restricciones y límites**
 
 ## 📄 Licencia
 
